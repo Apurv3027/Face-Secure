@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "31688777694",
+    "project_id": "face-3d5d5",
+    "storage_bucket": "face-3d5d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31688777694:android:1557aa9540964c9903474f",
+        "android_client_info": {
+          "package_name": "com.example.face_secure"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGo1mLcyYKdEnomsBvcez3jXsuovWmNQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,35 @@
+{
+    "name": "face_secure",
+    "short_name": "face_secure",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "FaceSecure is a Flutter-based mobile application that provides secure face detection and face recognition using Google ML Kit and TensorFlow Lite (MobileFaceNet). The app enables users to register their face, authenticate their identity, and perform real-time recognition with liveness detection, all while storing facial embeddings securely for privacy.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
